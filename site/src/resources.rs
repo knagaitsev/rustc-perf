@@ -20,7 +20,7 @@ struct StaticAssets;
 
 /// Frontend source files compiled by `npm`.
 #[derive(RustEmbed)]
-#[folder = "frontend/dist"]
+#[folder = "frontend/dist/"]
 #[include = "*.js"]
 #[include = "*.br"]
 #[include = "*.css"]
